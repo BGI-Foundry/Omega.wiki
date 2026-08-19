@@ -1,5 +1,3 @@
-# What if I want to publish a Plugin?
-
 The Omega project’s plugin system is based on a centralized registry in the [Wiki](https://github.com/asi-alliance/OmegaClaw-Core/wiki) and a standardized submission process via the [Issues section](https://github.com/asi-alliance/OmegaClaw-Core/issues).
 
 ### **Plugin Publication Process**
