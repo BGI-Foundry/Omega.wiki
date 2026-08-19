@@ -1,4 +1,4 @@
-| Plugin Name | URL | Describtion |
+| Plugin Name | URL | Description |
 | :--- | :---: | ---: |
 | .. | .. | .. |
 | .. | .. | .. |
