@@ -1,3 +1,0 @@
-- [Hackathon: Experimenting with new skills despite Docker‐based installation](https://github.com/singnet/Omega/wiki/Hackathon:-Experimenting-with-new-skills-despite-Docker%E2%80%90based-installation)
-- [Omega Plugins Spreadsheet](https://github.com/singnet/Omega/wiki/Omega-Plugins-Spreadsheet)
-- [Publication](https://github.com/singnet/Omega/wiki/Publication)
